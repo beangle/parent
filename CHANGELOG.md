@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.17.2
+
+| Dependency | From | To |
+|------------|------|-----|
+| logback (classic, core) | 1.6.6 | 1.6.8 |
+| typesafe-config | 1.4.9 | 1.4.10 |
+| Spring (beans, tx, aop) | 7.0.10 | 7.1.0 |
+| Hibernate (core, jcache) | 7.4.14.Final | 7.4.17.Final |
+| iText (kernel, layout, forms, sign, bouncy-castle-adapter) | 9.8.0 | 9.8.1 |
+| lettuce-core | 7.7.0.RELEASE | 7.9.0.RELEASE |
+| Netty (common, handler, transport) | 4.2.19.Final | 4.2.21.Final |
+| plantuml | 1.2026.8 | 1.2026.10 |
+| postgresql | 42.7.14 | 42.7.15 |
+| mssql-jdbc | 13.6.0.jre11 | 13.6.2.jre11 |
+| tomcat-embed-core | 11.0.27 | 11.0.29 |
+
+`hibernate-jcache` stays aligned with `beangle-hibernate-core` at `7.4.17.Final`.
+Spring 7.1.0 is a minor upgrade, verified against `cdi` and `data`.
+
 ## 0.17.0
 
 | Area | Change |

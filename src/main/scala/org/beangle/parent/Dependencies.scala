@@ -25,12 +25,12 @@ object Dependencies extends sbt.AutoPlugin {
   val slf4j = "org.slf4j" % "slf4j-api" % "2.0.20"
   val jul_to_slf4j = "org.slf4j" % "jul-to-slf4j" % "2.0.20"
   val log4j_to_slf4j = "org.apache.logging.log4j" % "log4j-to-slf4j" % "2.26.1"
-  val logback_classic = "ch.qos.logback" % "logback-classic" % "1.6.6"
-  val logback_core = "ch.qos.logback" % "logback-core" % "1.6.6"
+  val logback_classic = "ch.qos.logback" % "logback-classic" % "1.6.8"
+  val logback_core = "ch.qos.logback" % "logback-core" % "1.6.8"
 
   //config
   val snakeyaml = "org.yaml" % "snakeyaml" % "2.7"
-  val typesafe_config = "com.typesafe" % "config" % "1.4.9"
+  val typesafe_config = "com.typesafe" % "config" % "1.4.10"
 
   // file
   val apache_commons_compress = "org.apache.commons" % "commons-compress" % "1.28.0"
@@ -47,13 +47,13 @@ object Dependencies extends sbt.AutoPlugin {
   val msgpack = "org.msgpack" % "msgpack-core" % "0.9.12"
 
   //cdi
-  val spring_beans = "org.springframework" % "spring-beans" % "7.0.10"
-  val spring_tx = "org.springframework" % "spring-tx" % "7.0.10"
-  val spring_aop = "org.springframework" % "spring-aop" % "7.0.10"
+  val spring_beans = "org.springframework" % "spring-beans" % "7.1.0"
+  val spring_tx = "org.springframework" % "spring-tx" % "7.1.0"
+  val spring_aop = "org.springframework" % "spring-aop" % "7.1.0"
 
   //jpa
-  val hibernate_core = "org.beangle.hibernate" % "beangle-hibernate-core" % "7.4.14.Final"
-  val hibernate_jcache = ("org.hibernate.orm" % "hibernate-jcache" % "7.4.14.Final").exclude("org.hibernate.orm", "hibernate-core")
+  val hibernate_core = "org.beangle.hibernate" % "beangle-hibernate-core" % "7.4.17.Final"
+  val hibernate_jcache = ("org.hibernate.orm" % "hibernate-jcache" % "7.4.17.Final").exclude("org.hibernate.orm", "hibernate-core")
   val byte_buddy = "net.bytebuddy" % "byte-buddy" % "1.18.17"
   val jpa = "jakarta.persistence" % "jakarta.persistence-api" % "3.2.0"
 
@@ -63,11 +63,11 @@ object Dependencies extends sbt.AutoPlugin {
   //doc
   val poi = ("org.apache.poi" % "poi" % "6.0.0").exclude("org.apache.logging.log4j", "*")
   val poi_ooxml = ("org.apache.poi" % "poi-ooxml" % "6.0.0").exclude("org.apache.logging.log4j", "*")
-  val itext_kernel = "com.itextpdf" % "kernel" % "9.8.0"
-  val itext_layout = "com.itextpdf" % "layout" % "9.8.0"
-  val itext_forms = "com.itextpdf" % "forms" % "9.8.0"
-  val itext_sign = "com.itextpdf" % "sign" % "9.8.0"
-  val itext_bouncy_castle_adapter = "com.itextpdf" % "bouncy-castle-adapter" % "9.8.0"
+  val itext_kernel = "com.itextpdf" % "kernel" % "9.8.1"
+  val itext_layout = "com.itextpdf" % "layout" % "9.8.1"
+  val itext_forms = "com.itextpdf" % "forms" % "9.8.1"
+  val itext_sign = "com.itextpdf" % "sign" % "9.8.1"
+  val itext_bouncy_castle_adapter = "com.itextpdf" % "bouncy-castle-adapter" % "9.8.1"
 
   val pdfbox = "org.apache.pdfbox" % "pdfbox" % "3.0.8"
   val libreoffice = "org.libreoffice" % "libreoffice" % "26.2.2"
@@ -82,19 +82,19 @@ object Dependencies extends sbt.AutoPlugin {
     .exclude("com.google.code.gson", "gson")
     .exclude("org.json", "json")
     .exclude("org.slf4j", "*")
-  val lettuce = "io.lettuce" % "lettuce-core" % "7.7.0.RELEASE"
+  val lettuce = "io.lettuce" % "lettuce-core" % "7.9.0.RELEASE"
   val jgroups = "org.jgroups" % "jgroups" % "5.5.8.Final"
 
   // network
-  val netty_common = "io.netty" % "netty-common" % "4.2.19.Final"
-  val netty_handler = "io.netty" % "netty-handler" % "4.2.19.Final"
-  val netty_transport = "io.netty" % "netty-transport" % "4.2.19.Final"
+  val netty_common = "io.netty" % "netty-common" % "4.2.21.Final"
+  val netty_handler = "io.netty" % "netty-handler" % "4.2.21.Final"
+  val netty_transport = "io.netty" % "netty-transport" % "4.2.21.Final"
 
   //mail
   val jakarta_mail_api = "jakarta.mail" % "jakarta.mail-api" % "2.1.5"
   val jakarta_mail_angus = "org.eclipse.angus" % "angus-mail" % "2.0.5"
 
-  val plantuml = "net.sourceforge.plantuml" % "plantuml" % "1.2026.8"
+  val plantuml = "net.sourceforge.plantuml" % "plantuml" % "1.2026.10"
   //test
   val scalatest = "org.scalatest" %% "scalatest" % "3.2.20" % "test"
   val mockito = "org.mockito" % "mockito-core" % "5.24.0" % "test"
@@ -105,17 +105,17 @@ object Dependencies extends sbt.AutoPlugin {
   val jexl3 = "org.apache.commons" % "commons-jexl3" % "3.7.1"
 
   //db drivers
-  val postgresql = ("org.postgresql" % "postgresql" % "42.7.14").exclude("org.checkerframework", "checker-qual")
+  val postgresql = ("org.postgresql" % "postgresql" % "42.7.15").exclude("org.checkerframework", "checker-qual")
   val h2 = "com.h2database" % "h2" % "2.5.252"
   val HikariCP = "com.zaxxer" % "HikariCP" % "7.1.0"
   val jtds = "net.sourceforge.jtds" % "jtds" % "1.3.1"
   val ojdbc11 = "com.oracle.database.jdbc" % "ojdbc11" % "23.26.4.0.0"
   val orai18n = "com.oracle.database.nls" % "orai18n" % "23.26.4.0.0"
   val mysql_connector_java = "com.mysql" % "mysql-connector-j" % "26.10.0"
-  val mssql_jdbc = "com.microsoft.sqlserver" % "mssql-jdbc" % "13.6.0.jre11"
+  val mssql_jdbc = "com.microsoft.sqlserver" % "mssql-jdbc" % "13.6.2.jre11"
 
   //web container
-  val tomcat_embed_core = "org.apache.tomcat.embed" % "tomcat-embed-core" % "11.0.27"
+  val tomcat_embed_core = "org.apache.tomcat.embed" % "tomcat-embed-core" % "11.0.29"
   val io_undertow_core = "io.undertow" % "undertow-core" % "2.4.4.Final"
   val io_undertow_servlet = "io.undertow.ee" % "undertow-servlet" % "2.0.3.Final"
 
