@@ -1,7 +1,7 @@
 import BuildSettings.*
 import sbt.*
 
-version := "0.17.2"
+version := "0.17.3-SNAPSHOT"
 description := "Beangle Parent."
 organization := "org.beangle.parent"
 homepage := Some(uri("https://github.com/beangle/parent"))
